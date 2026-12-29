@@ -16,7 +16,7 @@ These are three placements and one target. Test each occurrence separately. Chec
 
 > Match each placement to our campaign and moderation records. What should the template change, what can stay, which destinations are still unknown and how do we verify the next export?
 
-[Examples](examples/english.md) · [Audit guide](references/outbound-links.md)
+[Examples](examples/english.md) · [Audit guide](references/outbound-links.md) · [Browse all SEO skills for Google and Yandex](https://github.com/bogzak/seo-skills)
 
 ## Install
 
