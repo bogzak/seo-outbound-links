@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Outbound Links"
+  short_description: "Review editorial, paid and user-generated outbound links"
+  default_prompt: "Use $seo-outbound-links to review links in articles, ads and comments against the terms of each placement."
